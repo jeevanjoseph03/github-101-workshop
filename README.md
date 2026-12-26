@@ -7,7 +7,7 @@ A simple, practical Git and GitHub workshop for engineering students. No prior e
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
-## What you will do in 2 hours
+## What you will do in 2 hours.
 
 1. **Setup** — Install Git, VS Code, create your GitHub account, and configure Git.
 2. **Git vs GitHub, Terminologies & Commands** — Understand how Git works and the key terms & commands.
